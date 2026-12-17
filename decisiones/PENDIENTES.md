@@ -29,7 +29,16 @@ ficha que lo resolvió.
 
 ## Inconsistencias abiertas
 
-Ninguna.
+1. **Rama por defecto (TEC-003).** La TEC-003 dice que `main` es la rama
+   estable y por defecto, pero en GitHub la rama por defecto sigue siendo
+   `claude/sumerian-base-structure-ab8tq0` (comprobado el 16-12-2026). La CI
+   programada corre sobre la rama por defecto, así que la prueba semanal no
+   comprueba `main`; hoy las dos apuntan al mismo commit (`c6950bd`). La
+   bitácora de `CONTEXTO.md` del 08-11-2026 dice que `main` pasó a ser la rama
+   por defecto: no se cumplió. Se resuelve cuando Fabián cambie la rama por
+   defecto en GitHub (Settings → General → Default branch) y borre las siete
+   ramas `claude/…` ya fusionadas. El entorno de trabajo no tiene permiso para
+   hacerlo: GitHub responde con un error 403.
 
 ## Resuelto
 

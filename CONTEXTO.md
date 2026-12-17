@@ -88,6 +88,7 @@ Fabián quiere un nombre que deje implícita la restauración del conocimiento p
 - **Ficha «computadora»**: verificar *ĝiš-ḫur* y *-zu* en el ePSD2.
 - **LEX-003**: vocabulario para «Dios único».
 - **Ficha para «y»**: *ù* es un préstamo acadio; cotejar en Jagersma la coordinación nativa.
+- **Rama por defecto (TEC-003)**: en GitHub sigue siendo `claude/sumerian-base-structure-ab8tq0`, no `main`. La cambia Fabián en Settings → General → Default branch y después borra las siete ramas `claude/…` ya fusionadas; el entorno de trabajo no tiene permiso (error 403). Registrada en `decisiones/PENDIENTES.md`.
 
 ## 7. Bitácora
 
@@ -124,3 +125,8 @@ Fabián quiere un nombre que deje implícita la restauración del conocimiento p
   - Licencias aceptadas sin asesoría legal.
   - Referencias completas: Foxvog, Oracc y ETCSL.
   - Las ramas antiguas `claude/…`, ya contenidas en `main`, las borra Fabián desde GitHub: el entorno de trabajo no tiene permiso para borrar ramas. Antes tiene que poner `main` como rama por defecto.
+- **16-12-2026**: revisión del estado, sin cambios en el estándar.
+  - El validador da 27 fichas válidas, las 65 pruebas pasan y la CI semanal del 15-12-2026 está en verde.
+  - Se intentó poner `main` como rama por defecto y borrar las ramas antiguas: el entorno de trabajo no tiene permiso (error 403). Corrección a la entrada del 08-11-2026: `main` no llegó a ser la rama por defecto. Queda como inconsistencia abierta en `decisiones/PENDIENTES.md`.
+  - Se intentó de nuevo cotejar la forma de cita de *gibil* en el ePSD2: el glosario sigue sin poder abrirse desde el entorno de trabajo.
+  - Por decisión de Fabián, el sumerio y el acadio siguen a ritmo secundario. Su plan de estudio va en la memoria privada, no aquí.
